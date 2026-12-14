@@ -1,0 +1,32 @@
+.pricing-call-page { background: #f8faf6; color: #2a392c; min-height: 100vh; }
+.pricing-call-header { align-items: center; border-bottom: 1px solid #e9eee7; display: flex; height: 70px; justify-content: space-between; padding: 0 clamp(20px, 6vw, 82px); }
+.pricing-call-header > button { background: transparent; border: 0; cursor: pointer; padding: 0; }
+.pricing-call-header .brand { margin: 0; }
+.pricing-call-header > span { color: #819181; font-size: 8px; font-weight: 700; letter-spacing: .9px; }
+.pricing-call-layout { align-items: start; display: grid; gap: clamp(45px, 9vw, 125px); grid-template-columns: .9fr 1fr; margin: 0 auto; max-width: 1120px; padding: 54px 32px 70px; }
+.pricing-call-copy { padding: 14px 0 0 10px; }
+.pricing-kicker, .form-step { color: #6a8b6e; font-size: 8px; font-weight: 700; letter-spacing: 1px; }
+.pricing-call-copy h1 { color: #2c3a2e; font: 600 43px/1.13 'Manrope', sans-serif; letter-spacing: -1.8px; margin: 13px 0; }
+.pricing-call-copy h1 em { color: #4e8b5b; font-family: Georgia, serif; font-weight: 400; }
+.pricing-call-copy > p { color: #818d80; font-size: 11px; line-height: 1.8; max-width: 390px; }
+.call-includes { display: grid; gap: 13px; margin-top: 26px; }
+.call-includes span { align-items: center; color: #667466; display: flex; font-size: 9px; gap: 8px; }
+.call-includes svg { background: #e7f1e5; border-radius: 50%; color: #4f8559; height: 20px; padding: 3px; width: 20px; }
+.pricing-call-form-panel { box-shadow: 0 14px 50px #344b3210; padding: 23px; }
+.pricing-call-form { display: grid; gap: 12px; }
+.pricing-call-form h2, .pricing-success h2 { color: #334135; font: 700 17px 'Manrope', sans-serif; margin: -5px 0 5px; }
+.pricing-call-form > label { color: #536053; display: grid; font-size: 9px; font-weight: 600; gap: 6px; }
+.pricing-call-form input, .pricing-call-form select, .pricing-call-form textarea { background: #fff; border: 1px solid #e4e9e1; border-radius: 5px; color: #435045; font: 10px 'DM Sans', sans-serif; min-height: 36px; outline: none; padding: 8px 9px; resize: vertical; width: 100%; }
+.pricing-call-form input:focus, .pricing-call-form select:focus, .pricing-call-form textarea:focus { border-color: #91b594; box-shadow: 0 0 0 3px #6c9f701a; }
+.optional-label { color: #a1a99f; font-size: 7px; font-weight: 500; margin-left: 4px; }
+.pricing-form-note { color: #a1a99f; font-size: 8px; text-align: center; }
+.pricing-success { align-items: flex-start; display: flex; flex-direction: column; min-height: 420px; justify-content: center; }
+.pricing-success > span { align-items: center; background: #e7f2e6; border-radius: 50%; color: #4c8755; display: flex; height: 43px; justify-content: center; margin-bottom: 16px; width: 43px; }
+.pricing-success p { color: #849084; font-size: 10px; line-height: 1.7; margin: 0 0 20px; }
+@media (max-width: 730px) {
+  .pricing-call-layout { gap: 27px; grid-template-columns: 1fr; padding: 35px 22px 50px; }
+  .pricing-call-copy { padding: 0; }
+  .pricing-call-copy h1 { font-size: 37px; }
+  .call-includes { gap: 9px; margin-top: 19px; }
+  .pricing-call-form-panel { padding: 18px; }
+}
